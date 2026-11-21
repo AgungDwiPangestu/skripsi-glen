@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .kartu { @apply bg-white shadow-sm sm:rounded-lg p-6; }
+    .judul-kartu { @apply text-lg font-semibold text-gray-800 mb-4; }
+    .tabel { @apply min-w-full text-sm border border-gray-200; }
+    .tabel th { @apply bg-gray-50 px-3 py-2 text-left font-semibold text-gray-700 border-b border-gray-200; }
+    .tabel td { @apply px-3 py-2 border-b border-gray-100 align-top; }
+    .angka { @apply text-right tabular-nums; }
+    .tombol { @apply inline-flex items-center px-4 py-2 bg-gray-800 rounded-md text-xs font-semibold text-white uppercase tracking-widest hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2; }
+    .tombol-kedua { @apply inline-flex items-center px-4 py-2 bg-white border border-gray-300 rounded-md text-xs font-semibold text-gray-700 uppercase tracking-widest hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2; }
+    .tautan { @apply text-indigo-700 hover:underline; }
+    .tautan-hapus { @apply text-red-700 hover:underline; }
+    .input { @apply mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:border-indigo-500 focus:ring-indigo-500; }
+}
