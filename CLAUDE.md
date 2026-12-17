@@ -24,7 +24,7 @@ File ini adalah konteks untuk AI agent (Claude Code, Cursor, Copilot, dll.) yang
 ## 2. Aturan kerja untuk agent (WAJIB)
 
 1. **Glen adalah penulis.** Ia menandatangani Pernyataan Keaslian Tugas Akhir dan harus mempertanggungjawabkan isi naskah serta kode saat sidang.
-2. **Agent tidak menulis paragraf naskah untuk diserahkan sebagai karya Glen.** **Kode aplikasi Laravel boleh ditulis oleh agent**, dengan syarat: kode dibuat sederhana dan mudah dibaca, bagian AHP/TOPSIS diberi komentar yang merujuk ke langkah rumus di bagian 5, dan agent menjelaskan setiap bagian yang ditulis supaya Glen memahami dan bisa mempertanggungjawabkannya saat sidang. Yang juga boleh dan dianjurkan:
+2. **Agent tidak menulis paragraf naskah dari nol untuk diserahkan sebagai karya Glen.** Agent **boleh** mengolah bahan tulisan Glen sendiri (poin-poin, catatan, draf kasar, rekaman penjelasan lisan yang ditranskrip) menjadi paragraf baku sesuai EYD dan template FTI, selama gagasan, fakta, dan urutan argumennya berasal dari Glen; hasilnya diberi tanda *track changes*/komentar agar Glen meninjau dan menyetujui setiap bagian. **Kode aplikasi Laravel boleh ditulis oleh agent**, dengan syarat: kode dibuat sederhana dan mudah dibaca, bagian AHP/TOPSIS diberi komentar yang merujuk ke langkah rumus di bagian 5, dan agent menjelaskan setiap bagian yang ditulis supaya Glen memahami dan bisa mempertanggungjawabkannya saat sidang. Yang juga boleh dan dianjurkan:
    - menjelaskan konsep, rumus, dan cara kerja (AHP, TOPSIS, Laravel, UML, dll.);
    - menyusun kerangka, panduan per paragraf, daftar periksa;
    - mencari dan memverifikasi referensi;
@@ -123,6 +123,12 @@ Hasil implementasi harus dicocokkan dengan perhitungan manual di Excel.
 7. Putra, I. P., R. K. Niswatin, dan A. Sanjaya. 2022. Perancangan Sistem Pendukung Keputusan Pemilihan Pemain Futsal Menggunakan Metode AHP dengan Pembobotan ROC. *Prosiding Seminar Nasional Inovasi Teknologi*, UN PGRI Kediri, hlm. 53–58.
 8. Samsaudin, R., Y. A. Pranoto, dan M. Orisa. 2021. Implementasi Metode AHP dan TOPSIS untuk Penilaian Karyawan Baru di CV. Originality Group Berbasis Web. *JATI* 5(2). — contoh uji akurasi vs keputusan nyata.
 9. Zidane, F. H., R. Hadiwiyanti, dan I. R. Mukhlis. 2026. Sistem Pendukung Keputusan Pemilihan Kandidat Pemagang Lowongan Marketing (Studi Kasus PT. Fleek Group Indonesia). *JATI* 10(3). — kriteria teknis + non-teknis.
+
+10. Hamari, J., dan M. Sjöblom. 2017. What is eSports and Why Do People Watch It? *Internet Research* 27(2): 211–232. doi:10.1108/IntR-04-2016-0085. — definisi esports (2.2.1).
+11. Republik Indonesia. 2022. UU No. 11 Tahun 2022 tentang Keolahragaan (LN 2022/71). — dicek dari teks resmi: Pasal 1 angka 12 = definisi olahraga prestasi; **Pasal 21 ayat (1)–(2)** = pemerintah membina olahraga berbasis teknologi digital/elektronik dalam lingkup olahraga prestasi. Kata "esports" tidak muncul di batang tubuh (penjelasan belum dicek).
+12. Kompas.com. 2020. Esports Jadi Olahraga Prestasi, Ini Harapan KONI (27 Agustus 2020). — pengakuan esports oleh KONI pada Rakernas 25–27 Agustus 2020; PBESI induk cabor. Sumber berita, bukan jurnal.
+
+Sumber yang **jangan** dipakai: Parmonangan dkk. (2022) untuk klaim pengakuan esports (makalahnya tentang pencak silat); klaim "UU 11/2022 Pasal 1 angka 12 mengatur esports" (keliru).
 
 **Gap penelitian:** AHP–TOPSIS sudah dipakai untuk seleksi atlet olahraga fisik, tetapi belum untuk atlet esports; penelitian Valorant yang ada membahas senjata dan lineup, bukan seleksi atlet.
 
